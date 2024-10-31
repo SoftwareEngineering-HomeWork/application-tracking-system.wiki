@@ -10,14 +10,24 @@ Automation of the entire run of the application including running the tests!
 Other new features
 
 Upload Resume versions
+
 Bookmark option for the job recommendations
+
 Enhanced Search to fetch latest job opportunities
+
 Updated country list that now supports 120+ countries
+
 Updated skills list so that you can present your profile without missing on any skill
+
 Refactorization of Class components into functional components which makes the code more maintainable
 
+
 Bug fixes
+
 Undefined profile image.
+
 Authentication into the application randomly not working.
+
 Unable to load matched jobs
+
 Application screen throwing null pointer randomly
