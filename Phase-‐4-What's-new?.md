@@ -1,6 +1,6 @@
 In Phase 4 of this project, we undertook a significant overhaul of both the backend and frontend to enhance maintainability, scalability, and performance. This document outlines the key improvements, new features, and technical changes made during this phase.
 
-1. Backend Transformation: From Flask to Node.js
+# 1. Backend Transformation: From Flask to Node.js
 The previous backend was implemented in Flask framework, resulting in complexity and code duplication across multiple modules. We have now transitioned the entire backend to Node.js. Below are the key benefits of this migration:
 
 Benefits of Moving to Node.js
@@ -16,7 +16,7 @@ Independent Microservices: Business logic is divided into modules that communica
 API Gateway: Centralized routing for all route handlers, improving security and simplifying external communication.
 This refactoring also improved the backend-frontend integration. We updated outdated package dependencies across both layers to eliminate compatibility issues that previously caused communication failures between the two.
 
-2. New Feature: Recruiter Dashboard
+# 2. New Feature: Recruiter Dashboard
 A key addition in Phase 4 is the Recruiter Dashboard. This feature allows recruiters to filter and fetch candidate profiles that match job descriptions using search parameters.
 
 Technical Details
@@ -27,7 +27,9 @@ Uses MongoDB Aggregation Pipelines to perform complex searches on candidate prof
 Secure access through JWT-based authentication.
 Role-based authorization ensures that only users with recruiter privileges can access this feature.
 UI/UX: Built using React.js with intuitive filters and quick profile previews for a seamless recruiter experience.
-3. Chrome Extension: Smart Application Helper
+
+
+# 3. Chrome Extension: Smart Application Helper
 We also developed a Chrome Extension to assist users in filling out job applications efficiently. This extension saves users' job-related information and helps filling applications to reduce repetitive tasks.
 
 How the Chrome Extension Works
@@ -38,7 +40,7 @@ Service Worker: Runs in the background and handles communication between the ext
 
 Storage: User information is saved locally using Chrome's storage API Provides a convenient UI for users to edit and manage their stored data via the extension popup. This extension improves the user experience by streamlining job applications and reducing manual effort, making it a practical companion for active job seekers.
 
-4. Web Scraping for Daily Job Recommendations
+# 4. Web Scraping for Daily Job Recommendations
 To keep users informed about the latest job openings, we implemented a web scraping module that provides daily job recommendations.
 
 Technical Details Scraping Strategy:
